@@ -7,6 +7,7 @@
 
 **Architecture Diagram**
 ![Swishh Architecture](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/SwishhArchitecture.jpg)
+                __ *Swishh Architecture* __
 
 1.	User sends a request to the front end which is hosted in Jetstream in Kubernetes.
 2.	Based on the user action appropriate request will be sent to the API Gateway.
