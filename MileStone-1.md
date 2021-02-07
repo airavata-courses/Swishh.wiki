@@ -1,9 +1,10 @@
 **Artifacts for Milestone 1**
 
-**Napkin Diagram.**
+**Napkin Diagram**
+<To be updated>
 
-
-*User journey diagram**
+**User journey diagram**
+<To be updated>
 
 **Architecture Diagram**
 ![Swishh Architecture](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/SwishhArchitecture.jpg)
