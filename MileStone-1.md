@@ -14,3 +14,9 @@
 3.	API Gateway after necessary filtering (Authentication, proxy checking, and Dynamic load balancing) will pass the request to the message broker.
 4.	The Messages will be picked up by the microservices using an event-based pull mechanism.
 5.	After processing the request, the necessary information is then written to or the requested information is the database and IU data storage archive.
+
+
+**UI Mockups**
+![Login](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/LoginSwishh.png)
+![Upload](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/UploadImage.png)
+![Galley view](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/GalleryView.png)
