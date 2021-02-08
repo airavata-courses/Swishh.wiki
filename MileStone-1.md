@@ -1,17 +1,17 @@
 #**Artifacts for Milestone 1**
 
-##**Napkin Diagram**
+## **Napkin Diagram**
 ![Napkin Diagram](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/Napkin%20Diagram.png)
 
-##**User Journey - Share and Upload**
+## **User Journey - Share and Upload**
 ![User Journey - Share and Upload](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/User%20Journey%20-%20Share%20%26%20Upload.png)
 This diagram represents a journey through the application. The users sign-in/ sign-up to the application. If users want to upload photos, they upload. Once users have images in their account, they can securely share them with groups or individuals.
 
-##**User Journey - Search**
+## **User Journey - Search**
 ![User Journey - Search](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/User%20Journey%20-%20Search.png)
 This flow runs you through the user journey while searching for the images. User can search for images using image search or by feature.
 
-##**Architecture Diagram**
+## **Architecture Diagram**
 ![Swishh Architecture](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/SwishhArchitecture.jpg)
                 
 1.	User sends a request to the front end which is hosted in Jetstream in Kubernetes.
@@ -21,7 +21,7 @@ This flow runs you through the user journey while searching for the images. User
 5.	After processing the request, the necessary information is then written to or the requested information is the database and IU data storage archive.
 
 
-##**UI Mockups**
+## **UI Mockups**
 
 Registered users are required to login to Swishh to upload or access already uploaded images.
  
