@@ -1,7 +1,7 @@
 **Artifacts for Milestone 1**
 
 **Napkin Diagram**
-<To be updated>
+![Napkin Diagram](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/Napkin%20Diagram.png)
 
 **User journey diagram**
 <To be updated>
