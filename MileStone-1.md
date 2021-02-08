@@ -4,7 +4,8 @@
 ![Napkin Diagram](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/Napkin%20Diagram.png)
 
 **User journey diagram**
-<To be updated>
+![User Journey - Share and Upload](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/User%20Journey%20-%20Share%20%26%20Upload.png) 
+![User Journey - Search](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/User%20Journey%20-%20Search.png)
 
 **Architecture Diagram**
 ![Swishh Architecture](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/SwishhArchitecture.jpg)
