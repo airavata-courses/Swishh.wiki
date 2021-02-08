@@ -22,6 +22,15 @@ This flow runs you through the user journey while searching for the images. User
 
 
 **UI Mockups**
+
+Registered users are required to login to Swishh to upload or access already uploaded images.
+ 
 ![Login](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/LoginSwishh.png)
-![Upload](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/UploadImage.png)
+
+Once they are authenticated with a secure login, they are now redirected to the Dashboard which has a gallery view of all their previously uploaded media.
+
 ![Galley view](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/GalleryView.png)
+
+These can be sorted based on filters, searched through using keywords, and also can be shared with other authentic users. Apart from that users can also upload new images from their local machines.
+
+![Upload](https://github.com/airavata-courses/Swishh/blob/master/Images/Milestone1/UploadImage.png)
