@@ -10,8 +10,9 @@ To run the application. Clone this repository first
 
 # git clone https://github.com/airavata-courses/Swishh.git -b rel/milestone2
 
-Then to start each service follow the below steps
-cd Swishh ->  to move in the project root directory
+Then to start each service follow the below steps:
+# cd Swishh ->  to move in the project root directory
+
 1. User Service
 # Install python[3.5] or above
 # Create a virtual environment - python3 -m venv <name> -env
