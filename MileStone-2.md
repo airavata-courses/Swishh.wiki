@@ -10,7 +10,7 @@ Instructions to login and use the application:
 
 5. Clone the repository from here: 
 Enter the following instructions and make sure all the microservices are running.
-npm install
-npm start
+* npm install
+* npm start
 
 
