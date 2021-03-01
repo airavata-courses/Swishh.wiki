@@ -1,6 +1,6 @@
 This page guides you through the setup of the project and using it.
 
-To run this project you need the folowing:
+To run this project you need the following:
 1. Java 8 or above
 2. Python 3
 3. Nodejs
@@ -44,11 +44,11 @@ Then to start each service follow the below steps:
 
 5. Front-End
 
-Instructions to login and use the application:
-
-5. Clone the repository from here: 
 Enter the following instructions and make sure all the microservices are running.
 * npm install
 * npm start
+
+Instructions to login and use the application:
+If you are a first time user, please sign up and use your credentials to sign in to your account. 
 
 
