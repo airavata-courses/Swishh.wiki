@@ -31,11 +31,10 @@ cd Swishh ->  to move in the project root directory
 # Run the Server.py
 
 3. ImageStorage Service
-   To start the image storage service, go to the service's root directory using
-   cd ImageStorage
-   To run the service, execute the following command
-    mvn spring-boot:run
-The project will start running on port number 8081
+   
+# To start the image storage service, go to the service's root directory using cd ImageStorage
+# To run the service, execute the following command mvn spring-boot:run
+# The project will start running on port number 8081
 
 4. Session Management
    To start the Session Management service, go to the service's root directory using
