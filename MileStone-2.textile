@@ -8,7 +8,7 @@ To run this project you need the folowing:
 
 To run the application. Clone this repository first
 
-git clone https://github.com/airavata-courses/Swishh.git -b rel/milestone2
+# git clone https://github.com/airavata-courses/Swishh.git -b rel/milestone2
 
 Then to start each service follow the below steps
 cd Swishh ->  to move in the project root directory
