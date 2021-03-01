@@ -37,11 +37,10 @@ cd Swishh ->  to move in the project root directory
 # The project will start running on port number 8081
 
 4. Session Management
-   To start the Session Management service, go to the service's root directory using
-   cd SessionManagement
-   To run the service, execute the following command
-    mvn spring-boot:run
-The project will start running on port number 8082
+# To start the Session Management service, go to the service's root directory using cd SessionManagement
+# To run the service, execute the following command mvn spring-boot:run
+# The project will start running on port number 8082
+
 5. Front-End
 
 Instructions to login and use the application:
