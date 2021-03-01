@@ -13,7 +13,16 @@ To run the application. Clone this repository first
 Then to start each service follow the below steps
 cd Swishh ->  to move in the project root directory
 1. User Service
+# Install python[3.5] or above
+# Create a virtual environment - python3 -m venv <name> -env
+# Activate the Virtual Environment - <name>\Scripts\activate
+# Install flask_restful - pip install flask_restful
+# Install flask_jwt - pip install flask_jwt
+# Run python create_tables.py
+# Run python app.py
+
 2. Image Metadata Service
+
 3. ImageStorage Service
    To start the image storage service, go to the service's root directory using
    cd ImageStorage
@@ -22,7 +31,7 @@ cd Swishh ->  to move in the project root directory
 The project will start running on port number 8081
 
 4. Session Management
-To start the Session Management service, go to the service's root directory using
+   To start the Session Management service, go to the service's root directory using
    cd SessionManagement
    To run the service, execute the following command
     mvn spring-boot:run
