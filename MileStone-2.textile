@@ -5,6 +5,7 @@ To run this project you need the following:
 2. Python 3
 3. Nodejs
 4. Npm
+5. Mysql
 
 To run the application. Clone this repository first
 
@@ -38,6 +39,7 @@ Then to start each service follow the below steps:
 # The project will start running on port number 8081
 
 4. Session Management
+# First make Sure Mysql instance is running and create a database with name "sessionjdbc". update the mysql credentials in application.properties
 # To start the Session Management service, go to the service's root directory using cd SessionManagement
 # To run the service, execute the following command mvn spring-boot:run
 # The project will start running on port number 8082
