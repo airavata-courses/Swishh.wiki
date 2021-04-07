@@ -38,7 +38,9 @@ Download Plugins (only for local systems)
 
 1. Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
 
-Name: Default, Path to Git executable: git*** 
+***
+Name: Default, Path to Git executable: git 
+*** 
 
 
 
