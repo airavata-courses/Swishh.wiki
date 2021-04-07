@@ -22,11 +22,9 @@ Push commit on Github repo the new code
 4. Then Jetstream VM instance is created to provide the resources for the deployed services.
 
 # Jenkins setup for CI/CD
-
-***
+> 
 # Steps:
-
-***
+> 
 We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream. We have also set up a GitHub webhook to automatically trigger builds when a push is made to specific branches. Each microservice has its own Jenkinsfile.
 
 Download Plugins (only for local systems)
@@ -39,7 +37,9 @@ Download Plugins (only for local systems)
 ## Add global configurations
 
 1. Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
-> 
+
+***Name: Default, Path to Git executable: git
+
 
 
 The Jenkins setup is located at http://149.165.170.227:8080/
