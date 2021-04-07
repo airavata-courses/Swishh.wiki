@@ -37,9 +37,9 @@ Download Plugins (only for local systems)
 ## Add global configurations
 
 1. Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
-Name: Default, Path to Git executable: git
-*** 
 
+*** 
+Name: Default, Path to Git executable: git
 
 
 The Jenkins setup is located at http://149.165.170.227:8080/
