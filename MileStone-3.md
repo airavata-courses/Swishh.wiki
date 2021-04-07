@@ -25,6 +25,9 @@ Push commit on Github repo the new code
 > 
 # Steps:
 > 
+
+Jenkins URL : http://149.165.170.227:8080/
+
 We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream. We have also set up a GitHub webhook to automatically trigger builds when a push is made to specific branches. Each microservice has its own Jenkinsfile.
 
 Download Plugins (only for local systems)
@@ -38,10 +41,43 @@ Download Plugins (only for local systems)
 
 1. Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
 
-***
-Name: Default, Path to Git executable: git 
-*** 
+    `Name: Default, Path to Git executable: git`
+2. Add NodeJS installations
 
+    `Name: node, Leave everything else as default`
+3. Add docker hub credentials by following this link Follow this tutorial to add your Docker credentials to ensure after the image is built, it is pushed to docker hub.
+4. Create a Job by selecting 'New Item' -> Enter Name -> Select Pipeline Job -> From Build Triggers select GitHub to hook trigger for GITScm polling
 
+# Building a pipeline :
 
-The Jenkins setup is located at http://149.165.170.227:8080/
+1. Definition: Pipeline script from SCM
+
+2. SCM: git
+
+3. Repository URL: https://github.com/airavata-courses/Swishh.git
+
+4. Branches to build: feature/jenkins
+
+5. Script path : swishh-image-service/jenkinsfile(or any service)
+
+6. Lightweight checkout: Checked
+
+7. Save
+
+# Steps for jenkins pipeline script
+
+1. Clone repository - getting the repository from github
+
+2. Prepare repository - due to our folder structure (with the files being in a sub-directory), we need to process the folders in order to access the files.
+
+3. Build repository - installing the dependencies using npm, mvn or pip.
+
+4. Test repository - running the unit tests for the services
+
+5. Building image - building the docker image using the Dockerfiles for each service
+
+6. Pushing image - pushing the built images to Docker Hub
+
+7. Deleting local image - cleaning up the local image so that dangling images do not consume space
+
+8. Deploy on openshift - ssh'ing and applying the deployment/service config files to create a pod that runs the images in docker hub.
