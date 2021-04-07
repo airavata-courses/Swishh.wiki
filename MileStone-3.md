@@ -21,7 +21,7 @@ Push commit on Github repo the new code
 3. Once CI is done, Jenkins continuously deploys the new microservice images from docker Hub on the Openshift platform.
 4. Then Jetstream VM instance is created to provide the resources for the deployed services.
 
-
+# 
 
 
 
