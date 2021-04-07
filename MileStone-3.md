@@ -21,9 +21,25 @@ Push commit on Github repo the new code
 3. Once CI is done, Jenkins continuously deploys the new microservice images from docker Hub on the Openshift platform.
 4. Then Jetstream VM instance is created to provide the resources for the deployed services.
 
-# Jenkins setup
+# Jenkins setup for CI/CD
 
 ***
+# Steps:
+
+***
+We have used Jenkins for our CI/CD that is deployed on a VM on the jetstream. We have also set up a GitHub webhook to automatically trigger builds when a push is made to specific branches. Each microservice has its own Jenkinsfile.
+
+Download Plugins (only for local systems)
+
+1. Go to Manage Jenkins
+2. Click on Manage Plugins
+3. Search and Install the following plugins from the 'Available' Tab Docker; Nodejs; SSH; Publish over SSH; Git
+4. Restart Jenkins to apply the installed plugins
+
+## Add global configurations
+
+1. Go to Manage Jenkins -> Click on Global Configuration Tool -> Add Git installation
+> 
 
 
 The Jenkins setup is located at http://149.165.170.227:8080/
