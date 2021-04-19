@@ -2,7 +2,15 @@ Jmeter Load Testing results
 
 When the number of threads to ramp us seconds is 80 to 10, that is when there are 80 threads for every 10 seconds, the results have been captured.
 
+![alt text](https://user-images.githubusercontent.com/47019410/115315382-317ca600-a145-11eb-9a88-2c6dc46adcac.png)
+
+![alt text](https://user-images.githubusercontent.com/47019410/115315404-3fcac200-a145-11eb-9852-9b6dacbaaf8b.png)
+
 To increase the load,the results have also been captured for a test suit with 500 threads for every 10 seconds.
+
+![alt text](https://user-images.githubusercontent.com/47019410/115315185-cc28b500-a144-11eb-8029-dcc4e1ca583f.png)
+
+![alt text](https://user-images.githubusercontent.com/47019410/115315152-bc10d580-a144-11eb-8cfd-eba3f76be4a6.png)
 
 Jmeter Stress Testing results 
 
