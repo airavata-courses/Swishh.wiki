@@ -1,4 +1,4 @@
-Jmeter Load Testing results 
+## Jmeter Load Testing results 
 
 When the number of threads to ramp us seconds is 80 to 10, that is when there are 80 threads for every 10 seconds, the results have been captured.
 
@@ -16,7 +16,7 @@ Results in Table
 
 ![alt text](https://user-images.githubusercontent.com/47019410/115315185-cc28b500-a144-11eb-8029-dcc4e1ca583f.png)
 
-Jmeter Stress Testing results 
+## Jmeter Stress Testing results 
 
 We have tested Swishh with various number of threads (users) in order to understand its behavior under diverse loads, in curiosity to determine if the application is capable of handling huge number of end users, all at once. This ensures that if there are any bugs or any bottlenecks, they can resolved before actually delivering the application in production. Thus generated results, i.e., the response time for every request, have then been drawn into graphs.
 
