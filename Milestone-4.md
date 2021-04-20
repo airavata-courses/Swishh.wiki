@@ -32,4 +32,9 @@ We have tested Swishh with various number of threads (users) in order to underst
 ### Observations:
 * When the response time of the HTTP request calls is collected over a hundred users, it can be noticed that apart from a couple, there is almost a uniform response time for the HTTP Request. On the other hand, when the number of users is 10000, the response time is not consistent, it increases and suddenly drops. This can also imply that when the number of users is incredibly high, there could be very few requests that might possess delayed response. 
 * When the number of samples reach in the range 2700-2800 and the number of threads per second is 2500, the tests are ceasing to run. This can be understood as the maximum capacity of the distributed systems.(GUI Mode)
+
+<img src="https://user-images.githubusercontent.com/47019410/115318595-08abdf00-a14c-11eb-9b20-d3f8129808f6.png" width="400">
+
+This is a capture of the successful results for 2500 threads per second. When this number is increased, the systems fails to run.
+
 * In order to improve the spike testing results, one can choose to perform tests in a non GUI mode from the command line or also minimize the number of listeners to optimize the testing suite.
