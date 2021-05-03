@@ -5,3 +5,5 @@ As a part of this milestone, we have also deployed the application on TACC cloud
 2. NGINX ensures that the requests are directed to the cloud server that is live, either IU cloud or the TACC cloud. It also helps in performing health checks. In NGINX, an upstream server was created with both the IP addresses.  
 3. Similar to the deployment setup that we have on jetstream, a build setup with CentOS has been deployed on the TACC cloud too. This way, we made sure there wont be any differences in the performance. 
 4. An additional step to include to deploy the application on TACC was also included in the Jenkinsfile, therefore there was continuous deployment to both jetstream and the TACC.
+
+# Testing
