@@ -28,5 +28,6 @@ For TACC deployment, we cloned the exact replica of our setup on IU with a CentO
 `($kubectl scale --replicas=0 deployment/gateway-deploy)`
 2. Once that was done, all we need to do is fire up the UI and check if the application is running properly.
 `$kubectl scale --replicas=0 deployment/gateway-deploy`
+
 Following are some of the important URLs that would be required for the testing:
 * Then, the application was accessed to verify if everything was running smoothly.
