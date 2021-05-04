@@ -2,7 +2,7 @@
 As a part of this milestone, we have also deployed the application on TACC cloud, to make it available always in scenarios where the jetstream fails to get up and running.
 
 # Milestone-Goals:
-1. Developing multi-component systems by multiple teams which is to be integrated, tested, deployed into production, and operated at scale.
+1. Developing multi-component systems which is to be integrated, tested, deployed into production, and operated at scale.
 2. Deploying our APIs across both TACC and IU instances of Jetstream.
 3. The pipelines were restructured to keep them in synchrinization in both IU and TACC.
 4. During the Blue-Green Deployments, in case of any failures interchange between TACC and IU.
