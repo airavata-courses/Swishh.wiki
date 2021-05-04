@@ -24,5 +24,6 @@ For TACC deployment, we cloned the exact replica of our setup on IU with a CentO
 
 
 # Testing
-* We needed to make all the replicas of the gateway down to verify if NGINX would correctly redirect to the TACC cloud. ($kubectl scale --replicas=0 deployment/gateway-deploy)
+* We needed to make all the replicas of the gateway down to verify if NGINX would correctly redirect to the TACC cloud. 
+`($kubectl scale --replicas=0 deployment/gateway-deploy)`
 * Then, the application was accessed to verify if everything was running smoothly.
